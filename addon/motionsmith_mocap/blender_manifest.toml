@@ -1,0 +1,32 @@
+schema_version = "1.0.0"
+
+id = "motionsmith_mocap"
+version = "0.0.3"
+name = "MotionSmith Mocap"
+tagline = "Free Video Mocap (6 AI models) and PEAR Live Link for Blender"
+maintainer = "Sertan Koç (OneManStudio)"
+type = "add-on"
+
+website = "https://www.motionsmithai.com/"
+tags = ["Animation"]
+
+blender_version_min = "5.2.0"
+
+# The worker is not part of this package: it runs as a separate process.
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 MotionSmith AI"]
+
+platforms = ["windows-x64"]
+
+[permissions]
+network = "Download the runtime only when the user requests installation"
+files = "Read video files and write motion job packages"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "*.pyo",
+  "/.git/",
+  "/*.zip",
+]
